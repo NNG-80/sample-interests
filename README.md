@@ -14,6 +14,6 @@ I'm majoring in Cyber Security at UTSA and I am interested in music, can play th
 -Technology
 ## 🔗 Links
 [![GitHub](https://img.shields.io/badge/GitHub-100000?logo=github&logoColor=white)](https://github.com/<NNG-80>)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](.https://www.linkedin.com/in/noah-garza-9396a0320/.)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)]](https://www.linkedin.com/in/noah-garza/)
 
 _"Sometimes you will never know the value of a moment until it becomes a memory."_
